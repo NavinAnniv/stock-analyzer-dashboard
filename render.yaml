@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: stock-analyzer-dashboard
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: "1440"
+      - key: STOCK_CACHE_TTL_SECONDS
+        value: "300"
+      - key: DEFAULT_PREDICTION_DAYS
+        value: "14"
+      - key: DEFAULT_HISTORY_PERIOD
+        value: 6mo

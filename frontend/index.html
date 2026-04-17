@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stock Analyzer Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              ink: "#111827",
+              mist: "#f3f4f6",
+              ocean: "#0f766e",
+              sand: "#f6e9d7",
+              ember: "#c2410c"
+            },
+            boxShadow: {
+              panel: "0 20px 80px rgba(15, 23, 42, 0.18)"
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+  </head>
+  <body class="min-h-screen bg-slate-100 text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100">
+    <div id="root"></div>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/chart.js@4.4.3/dist/chart.umd.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/babel" src="/static/js/app.js"></script>
+  </body>
+</html>
